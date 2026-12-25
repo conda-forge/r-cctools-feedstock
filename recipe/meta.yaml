@@ -3,7 +3,7 @@
 
 package:
   name: r-cctools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3c7cc2c4dc7290db82b0d38a37ab3b0b34fc89414d80458aa5db5ebe4bbf10c7
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
